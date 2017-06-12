@@ -1,7 +1,7 @@
 | ID                                            | 3                                                                                                                                |
 |-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Descrição                                     | CT003 - Testar Cadastro de Tarefa                                                                                                |
-| Objetivo                                      | Testar o cadastro de tarefas funciona da maneira especificada                                                                    |
+| Descrição                                     | TC027 Testar Mostrar Tarefas Arquivadas.                                                                                                |
+| Objetivo                                      | Mostrar as tarefas que já foram arquivadas pelo usuário.                                                                      |
 | Requisito                                     | 4.1    (A1) Cadastrar Tarefa                                                                                                     |
 | Foco de Qualidade                             | Funcionalidade                                                                                                                   |
 | Nível                                         | Funcional(Sistema)                                                                                                               |
